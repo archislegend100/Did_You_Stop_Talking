@@ -1,18 +1,3 @@
-<<<<<<< HEAD
-# Did You Stop Talking — Takneek'25
-
-Submission for the Takneek'25 inter-hall technical competition at IIT Kanpur, under the Pool Peshwas category.
-
-This repository is a placeholder for the project code and materials for the "Did You Stop Talking" problem statement. The project involves detecting when a speaker has finished speaking using audio signal processing and speech activity detection techniques.
-
-## Status
-
-This repository is in preparation. The submission materials will be added here upon completion.
-
-## Context
-
-Takneek is the annual inter-hall technical championship of IIT Kanpur. The Pool Peshwas format involves coordinated group submissions across a defined problem statement.
-=======
 # Takneek Zenith PS 2025- "Did You Stop Talking?"
 
 Implements the **WhisperX** paper pipeline (VoiceActivityDetection → batched Whisper transcription → forced phoneme alignment → Diarization to create feature rich segments → Assigning speaker ids to each segment → produce a CSV displaying start_time, end_time, speaker_labels and transcript text.
@@ -65,4 +50,4 @@ If no token is provided, the pipeline automatically falls back to a **free, loca
 ## Notes
 - We **do not charge** or call any paid services. All models/libraries are free/open.  
 - If `--nmin == --nmax`, we try to enforce the exact number in diarization; otherwise we keep the discovered number within the provided range when feasible by merging very similar clusters.
->>>>>>> 719c876 (Update repository structure)
+
