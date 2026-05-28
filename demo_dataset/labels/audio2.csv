@@ -1,0 +1,12 @@
+start_time,end_time,speaker_label,transcript
+0.0,2.3,speaker_1,"Oye Sameer, kal raat tu itna late kahan tha?"
+2.4,5.0,speaker_2,"Arre yaar, coding contest chal raha tha online. Time ka pata hi nahi chala."
+5.1,7.3,speaker_1,Matlab tu fir se geek mode on kar ke baitha tha?
+7.4,9.8,speaker_2,"Haan, par iss baar rank decent aaya. Top 200!"
+9.9,12.0,speaker_1,"Wah bhai, treat toh banti hai. Canteen ki cold coffee chal?"
+12.1,14.2,speaker_2,"Chal, but tu pay karega. Maine toh abhi tak apni scholarship ka paisa nahi uthaya."
+14.3,16.0,speaker_1,"Acha excuse hai. Chal theek hai, main hi de deta hoon."
+16.1,18.5,speaker_2,Waise kal football khelne aa raha hai kya?
+18.6,20.3,speaker_1,Of course! Tumhare bina toh team incomplete lagti hai.
+20.4,22.6,speaker_2,"Bas fir, kal coding ke baad ground pe milte hain."
+22.7,24.5,speaker_1,"Done. Cold coffee tonight, football tomorrow. Perfect plan!"

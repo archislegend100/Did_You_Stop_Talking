@@ -1,0 +1,15 @@
+start_time,end_time,speaker_label,transcript
+0.0,2.0,speaker_1,"Bhai, kal tu gym gaya tha kya?"
+2.1,4.2,speaker_2,"Nahin yaar, alarm baja hi nahi. Subah uthna hi miss ho gaya."
+4.3,6.0,speaker_1,Matlab fir se resolution tod diya?
+6.1,8.0,speaker_2,"Arre nahi, aaj shaam ko jaane ka plan hai. Consistency maintain karni padegi."
+8.1,10.3,speaker_1,Waise gym ke baad protein shake bhi le raha hai na?
+10.4,13.0,speaker_2,"Haan, le raha hoon, but flavor bakwaas hai. Chocolate bola tha, aur taste lag raha hai medicine jaisa."
+13.1,15.2,speaker_1,Toh protein shake ke bahane tu chocolate milkshake dhoondh raha hai?
+15.3,17.5,speaker_2,"Bilkul. Agar healthy aur tasty dono mile, toh life set hai."
+17.6,20.2,speaker_1,"Kal ek naya fitness café khula hai near campus, healthy snacks aur smoothies milte hain."
+20.3,22.6,speaker_2,"Oh nice, phir toh weekend pe chalte hain. Cheat day bhi justify ho jaayega."
+22.7,24.8,speaker_1,"Cheat day nahi, treat day bol. Workout ke baad reward milna chahiye."
+24.9,27.1,speaker_2,Theek bola. Kal gym ke baad seedha café chalte hain. Deal?
+27.2,29.2,speaker_1,Deal! Alarm set kar lena warna firse plan cancel ho jaayega.
+29.3,31.5,speaker_2,"Pakka, kal tu khud mujhe call karke utha dena."

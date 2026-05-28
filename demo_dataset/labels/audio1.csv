@@ -1,0 +1,13 @@
+start_time,end_time,speaker_label,transcript
+0.0,3.2,speaker_1,"Arre Rohan, kal tum presentation ke liye taiyaar ho gaye?"
+3.3,7.0,speaker_2,"Honestly, thoda thoda. Slides ban gaye hain, but practice abhi baaki hai."
+7.2,10.5,speaker_1,"Haan, wahi sabse important hota hai. Sir ne bola tha, ""Confidence is the key."""
+10.6,14.0,speaker_2,"Exactly! Lekin jab stage pe jaata hoon na, bas dil fast-forward pe chalne lagta hai."
+14.2,16.8,speaker_1,Matlab tumhare dil ki speed Wi-Fi se bhi tez hai?
+16.9,19.2,speaker_2,"Haan, lekin network kabhi kabhi down ho jaata hai. Words hi bhool jaata hoon."
+19.4,23.7,speaker_1,Don’t worry. Hum aaj shaam ko ek mock session kar lete hain. Main tumhe audience ki tarah judge karungi.
+23.8,26.0,speaker_2,"Wah, phir toh mujhe apni acting skills bhi dikhani padegi."
+26.1,29.5,speaker_1,"Bas acting nahi, clarity bhi. Audience ko impress karna hai, confuse nahi."
+29.6,32.0,speaker_2,"Deal! Chal, fir shaam ko library ke discussion room mein milte hain."
+32.2,36.0,speaker_1,Perfect. And don’t forget—confidence pe kaam karo. Tumhare ideas already strong hain.
+36.1,39.0,speaker_2,"Thanks, Aditi. Tumhari pep talk ke bina toh main abhi bhi panic mode mein hota."
